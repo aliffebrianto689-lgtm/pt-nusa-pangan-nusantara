@@ -1,0 +1,867 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusa Pangan Intelligence | PT Nusa Pangan Nusantara</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-symbol">NP</div>
+      <div>
+        <h2>NUSA PANGAN</h2>
+        <span>INTELLIGENCE PLATFORM</span>
+      </div>
+    </div>
+
+    <div class="nav-label">WORKSPACE</div>
+
+    <nav class="navigation">
+      <a href="#overview" class="nav-link active">
+        <span>◫</span> Intelligence Center
+      </a>
+      <a href="#company" class="nav-link">
+        <span>▦</span> Company Profile
+      </a>
+      <a href="#commodity" class="nav-link">
+        <span>◈</span> Commodity Intelligence
+      </a>
+      <a href="#regional" class="nav-link">
+        <span>⌖</span> Regional Intelligence
+      </a>
+      <a href="#data" class="nav-link">
+        <span>▤</span> Data Intelligence
+      </a>
+      <a href="#analytics" class="nav-link">
+        <span>⌁</span> Analytics & ML
+      </a>
+      <a href="#trade" class="nav-link">
+        <span>⇄</span> Trade Intelligence
+      </a>
+      <a href="#reports" class="nav-link">
+        <span>▧</span> Report Center
+      </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="status-card">
+        <div class="status-dot"></div>
+        <div>
+          <strong>System Operational</strong>
+          <small>Local Intelligence System</small>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        PT Nusa Pangan Nusantara<br>
+        <span>Business Intelligence Concept</span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="mobile-overlay" id="overlay"></div>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <div>
+          <div class="breadcrumb">NUSA PANGAN / <span id="currentPage">INTELLIGENCE CENTER</span></div>
+          <div class="topbar-title">Agricultural Business Intelligence</div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="data-period">
+          <span class="period-dot"></span>
+          Dataset 2015
+        </div>
+        <div class="profile-avatar">NP</div>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+
+      <!-- OVERVIEW -->
+      <section id="overview" class="page-section">
+        <div class="hero-section">
+          <div class="hero-content">
+            <div class="eyebrow">AGRICULTURAL MARKET INTELLIGENCE</div>
+            <h1>Understanding Agriculture.<br><span>Connecting Opportunities.</span></h1>
+            <p>
+              Platform analisis komoditas pertanian untuk memahami potensi
+              produksi jagung dan kedelai Indonesia melalui pendekatan
+              statistik dan machine learning.
+            </p>
+            <div class="hero-actions">
+              <a href="#analytics" class="btn-primary">Explore Intelligence ↗</a>
+              <a href="#data" class="btn-secondary">View Dataset</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-circle circle-one"></div>
+            <div class="hero-circle circle-two"></div>
+            <div class="hero-stat">
+              <span>INDONESIA AGRICULTURE</span>
+              <strong>20.57 M</strong>
+              <small>Ton produksi dua komoditas · 2015</small>
+            </div>
+            <div class="floating-tag">JAGUNG + KEDELAI</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">EXECUTIVE OVERVIEW</span>
+            <h2>National Production Overview</h2>
+            <p>Ringkasan produksi berdasarkan dataset tahun 2015.</p>
+          </div>
+          <span class="source-label">SOURCE: DATASET 2015</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span>Total Produksi</span>
+              <div class="kpi-icon">▦</div>
+            </div>
+            <h3 id="totalProduction">20.575.618</h3>
+            <p>Ton · Jagung + Kedelai</p>
+            <div class="kpi-foot">Total nasional dari sumber</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span>Produksi Jagung</span>
+              <div class="kpi-icon green">◈</div>
+            </div>
+            <h3 id="cornProduction">19.612.435</h3>
+            <p>Ton · 2015</p>
+            <div class="kpi-foot">Komoditas utama dalam dataset</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span>Produksi Kedelai</span>
+              <div class="kpi-icon gold">◉</div>
+            </div>
+            <h3 id="soyProduction">963.183</h3>
+            <p>Ton · 2015</p>
+            <div class="kpi-foot">Komoditas pangan strategis</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span>Provinsi Tersedia</span>
+              <div class="kpi-icon blue">⌖</div>
+            </div>
+            <h3 id="provinceCount">33</h3>
+            <p>Provinsi dengan data numerik</p>
+            <div class="kpi-foot">DKI Jakarta tidak tersedia</div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel chart-panel large-panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">PRODUCTION RANKING</span>
+                <h3>Leading Production Regions</h3>
+                <p>Sepuluh provinsi dengan produksi tertinggi.</p>
+              </div>
+              <select id="chartCommodity" class="select-control">
+                <option value="jagung">Jagung</option>
+                <option value="kedelai">Kedelai</option>
+              </select>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="provinceChart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel chart-panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">COMMODITY COMPOSITION</span>
+                <h3>Production Share</h3>
+                <p>Perbandingan total nasional.</p>
+              </div>
+            </div>
+            <div class="chart-wrap doughnut-wrap">
+              <canvas id="compositionChart"></canvas>
+            </div>
+            <div class="legend-list">
+              <div><span class="legend-dot corn-dot"></span> Jagung <strong>95,32%</strong></div>
+              <div><span class="legend-dot soy-dot"></span> Kedelai <strong>4,68%</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-panel">
+          <div class="insight-symbol">✦</div>
+          <div>
+            <span class="eyebrow">AUTOMATED DATA INSIGHT</span>
+            <h3>Temuan utama dari data produksi</h3>
+            <p id="overviewInsight">
+              Jawa Timur menjadi provinsi dengan produksi jagung dan kedelai
+              tertinggi berdasarkan dataset 2015.
+            </p>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>Catatan data:</strong> Dataset ini menunjukkan produksi pertanian
+          tahun 2015, bukan volume ekspor, impor, harga, konsumsi, maupun stok.
+          Nilai nasional dan penjumlahan provinsi memiliki selisih rekonsiliasi
+          sebesar 1 ton pada masing-masing komoditas.
+        </div>
+      </section>
+
+      <!-- COMPANY -->
+      <section id="company" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">CORPORATE INFORMATION</span>
+            <h2>Company Profile</h2>
+            <p>Mengenal identitas dan arah bisnis perusahaan.</p>
+          </div>
+        </div>
+
+        <div class="company-hero panel">
+          <div>
+            <span class="eyebrow">ABOUT THE COMPANY</span>
+            <h2>PT Nusa Pangan Nusantara</h2>
+            <p>
+              Konsep perusahaan agribisnis yang berfokus pada perdagangan,
+              pengadaan, dan distribusi komoditas pangan, khususnya jagung
+              dan kedelai.
+            </p>
+            <p>
+              Perusahaan dirancang untuk menghubungkan potensi produksi
+              pertanian daerah dengan kebutuhan pasar domestik maupun
+              peluang pasar internasional.
+            </p>
+          </div>
+          <div class="company-mark">NP<span>+</span></div>
+        </div>
+
+        <div class="three-grid">
+          <div class="panel info-card">
+            <div class="info-icon">◎</div>
+            <h3>Visi</h3>
+            <p>
+              Menjadi perusahaan perdagangan komoditas pangan yang adaptif,
+              terpercaya, dan berbasis informasi.
+            </p>
+          </div>
+          <div class="panel info-card">
+            <div class="info-icon">↗</div>
+            <h3>Misi</h3>
+            <p>
+              Mengoptimalkan potensi pertanian, membangun jaringan pemasok,
+              dan mengembangkan distribusi komoditas secara efisien.
+            </p>
+          </div>
+          <div class="panel info-card">
+            <div class="info-icon">◇</div>
+            <h3>Strategi</h3>
+            <p>
+              Menggunakan data produksi dan analisis wilayah untuk mendukung
+              keputusan pengadaan serta perencanaan pasar.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-heading compact-heading">
+          <div>
+            <span class="eyebrow">BUSINESS MODEL</span>
+            <h2>Business Ecosystem</h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span>01</span>
+            <h3>Procurement</h3>
+            <p>Identifikasi wilayah potensial dan pemasok komoditas.</p>
+          </div>
+          <div class="process-step">
+            <span>02</span>
+            <h3>Quality Control</h3>
+            <p>Perencanaan pemeriksaan kualitas dan standar produk.</p>
+          </div>
+          <div class="process-step">
+            <span>03</span>
+            <h3>Distribution</h3>
+            <p>Perencanaan distribusi ke pasar domestik.</p>
+          </div>
+          <div class="process-step">
+            <span>04</span>
+            <h3>International Trade</h3>
+            <p>Pengembangan peluang perdagangan internasional.</p>
+          </div>
+        </div>
+
+        <div class="notice">
+          Informasi profil dan model bisnis di halaman ini merupakan rancangan
+          perusahaan untuk proyek. Halaman ini tidak menyatakan bahwa perusahaan
+          telah melakukan transaksi atau kegiatan operasional nyata.
+        </div>
+      </section>
+
+      <!-- COMMODITY -->
+      <section id="commodity" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">COMMODITY INTELLIGENCE</span>
+            <h2>Commodity Portfolio</h2>
+            <p>Analisis dua komoditas utama dalam dataset.</p>
+          </div>
+        </div>
+
+        <div class="commodity-grid">
+          <div class="commodity-card corn-card">
+            <div class="commodity-image corn-image">🌽</div>
+            <div class="commodity-content">
+              <span class="commodity-tag">COMMODITY 01</span>
+              <h2>Jagung</h2>
+              <p>
+                Komoditas pangan dan bahan baku industri pakan ternak
+                dengan kontribusi produksi terbesar dalam dataset.
+              </p>
+              <div class="commodity-number" id="commodityCornNumber">19.612.435</div>
+              <small>Ton produksi nasional · 2015</small>
+              <div class="commodity-divider"></div>
+              <div class="commodity-detail">
+                <span>Provinsi tertinggi</span>
+                <strong>Jawa Timur</strong>
+              </div>
+              <div class="commodity-detail">
+                <span>Kontribusi Jawa Timur</span>
+                <strong>31,26%</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="commodity-card soy-card">
+            <div class="commodity-image soy-image">🫘</div>
+            <div class="commodity-content">
+              <span class="commodity-tag">COMMODITY 02</span>
+              <h2>Kedelai</h2>
+              <p>
+                Komoditas pangan yang digunakan sebagai bahan baku
+                berbagai produk olahan dan kebutuhan industri pangan.
+              </p>
+              <div class="commodity-number" id="commoditySoyNumber">963.183</div>
+              <small>Ton produksi nasional · 2015</small>
+              <div class="commodity-divider"></div>
+              <div class="commodity-detail">
+                <span>Provinsi tertinggi</span>
+                <strong>Jawa Timur</strong>
+              </div>
+              <div class="commodity-detail">
+                <span>Kontribusi Jawa Timur</span>
+                <strong>35,82%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">COMMODITY COMPARISON</span>
+              <h3>Production Comparison</h3>
+              <p>Perbandingan produksi jagung dan kedelai pada wilayah teratas.</p>
+            </div>
+          </div>
+          <div class="chart-wrap medium-chart">
+            <canvas id="comparisonChart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- REGIONAL -->
+      <section id="regional" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">REGIONAL INTELLIGENCE</span>
+            <h2>Regional Production Analysis</h2>
+            <p>Identifikasi wilayah berdasarkan kontribusi dan peringkat produksi.</p>
+          </div>
+        </div>
+
+        <div class="regional-highlight">
+          <div class="regional-highlight-main">
+            <span class="eyebrow">TOP PRODUCTION REGION</span>
+            <h2>Jawa Timur</h2>
+            <p>Menempati peringkat pertama untuk jagung dan kedelai.</p>
+          </div>
+          <div class="regional-metric">
+            <span>Jagung</span>
+            <strong>6.131.163 ton</strong>
+            <small>31,26% kontribusi nasional</small>
+          </div>
+          <div class="regional-metric">
+            <span>Kedelai</span>
+            <strong>344.998 ton</strong>
+            <small>35,82% kontribusi nasional</small>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">REGIONAL RANKING</span>
+                <h3>Top 10 Provinces</h3>
+              </div>
+              <select id="regionalCommodity" class="select-control">
+                <option value="jagung">Jagung</option>
+                <option value="kedelai">Kedelai</option>
+              </select>
+            </div>
+            <div id="regionalRanking" class="ranking-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">REGIONAL DISTRIBUTION</span>
+                <h3>Province Explorer</h3>
+                <p>Pilih provinsi untuk melihat informasi produksi.</p>
+              </div>
+            </div>
+            <select id="provinceSelect" class="select-control full-select"></select>
+            <div id="provinceDetail" class="province-detail"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATA INTELLIGENCE -->
+      <section id="data" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">DATA MANAGEMENT & EXPLORATION</span>
+            <h2>Data Intelligence</h2>
+            <p>Dataset sumber, hasil pengolahan, dan pemeriksaan kualitas data.</p>
+          </div>
+          <span class="source-label">BPS · 2015</span>
+        </div>
+
+        <div class="data-summary">
+          <div>
+            <strong>34</strong>
+            <span>Baris sumber</span>
+          </div>
+          <div>
+            <strong>33</strong>
+            <span>Provinsi numerik</span>
+          </div>
+          <div>
+            <strong>2</strong>
+            <span>Komoditas</span>
+          </div>
+          <div>
+            <strong>2015</strong>
+            <span>Tahun referensi</span>
+          </div>
+        </div>
+
+        <div class="tab-navigation">
+          <button class="tab-button active" data-tab="rawTab">Data Mentah</button>
+          <button class="tab-button" data-tab="processedTab">Data Olahan</button>
+          <button class="tab-button" data-tab="qualityTab">Data Quality</button>
+        </div>
+
+        <div class="tab-content active" id="rawTab">
+          <div class="panel">
+            <div class="panel-header table-heading">
+              <div>
+                <span class="eyebrow">SOURCE DATA</span>
+                <h3>Raw Production Dataset</h3>
+                <p>Data produksi sebelum pengolahan statistik.</p>
+              </div>
+              <button class="btn-primary small-btn" id="downloadRaw">↓ Download CSV</button>
+            </div>
+            <div class="table-tools">
+              <input type="text" id="rawSearch" placeholder="Cari nama provinsi...">
+              <span id="rawCount" class="table-count"></span>
+            </div>
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Provinsi</th>
+                    <th>Jagung (Ton)</th>
+                    <th>Kedelai (Ton)</th>
+                  </tr>
+                </thead>
+                <tbody id="rawTableBody"></tbody>
+              </table>
+            </div>
+            <div class="table-note">
+              Tanda "..." menunjukkan data tidak tersedia pada sumber, bukan angka nol.
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="processedTab">
+          <div class="panel">
+            <div class="panel-header table-heading">
+              <div>
+                <span class="eyebrow">PROCESSED DATA</span>
+                <h3>Statistical Transformation</h3>
+                <p>Kontribusi, peringkat, dan total produksi tiap provinsi.</p>
+              </div>
+              <button class="btn-primary small-btn" id="downloadProcessed">↓ Download CSV</button>
+            </div>
+            <div class="table-tools">
+              <input type="text" id="processedSearch" placeholder="Cari nama provinsi...">
+              <select id="processedSort" class="select-control">
+                <option value="total">Total produksi</option>
+                <option value="jagung">Produksi jagung</option>
+                <option value="kedelai">Produksi kedelai</option>
+                <option value="rankCorn">Peringkat jagung</option>
+                <option value="rankSoy">Peringkat kedelai</option>
+              </select>
+              <span id="processedCount" class="table-count"></span>
+            </div>
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Provinsi</th>
+                    <th>Jagung</th>
+                    <th>Kedelai</th>
+                    <th>Kontribusi J</th>
+                    <th>Kontribusi K</th>
+                    <th>Rank J</th>
+                    <th>Rank K</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody id="processedTableBody"></tbody>
+              </table>
+            </div>
+            <div class="table-note">
+              Kontribusi dihitung menggunakan total nasional dari sumber data.
+              Total provinsi merupakan penjumlahan dua komoditas.
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="qualityTab">
+          <div class="quality-grid">
+            <div class="panel quality-card">
+              <span class="quality-icon">✓</span>
+              <h3>Validasi Angka</h3>
+              <strong id="validNumberCount">66</strong>
+              <p>Nilai numerik dari 33 provinsi.</p>
+              <span class="quality-status">DIPERIKSA</span>
+            </div>
+            <div class="panel quality-card">
+              <span class="quality-icon warning-icon">!</span>
+              <h3>Data Tidak Tersedia</h3>
+              <strong id="missingCount">2</strong>
+              <p>Kolom jagung dan kedelai untuk DKI Jakarta.</p>
+              <span class="quality-status warning-status">PERLU CATATAN</span>
+            </div>
+            <div class="panel quality-card">
+              <span class="quality-icon">⌕</span>
+              <h3>Provinsi Duplikat</h3>
+              <strong id="duplicateCount">0</strong>
+              <p>Pemeriksaan nama provinsi pada data sumber.</p>
+              <span class="quality-status">DIPERIKSA</span>
+            </div>
+          </div>
+
+          <div class="panel quality-report">
+            <span class="eyebrow">DATA VALIDATION REPORT</span>
+            <h3>Catatan Kualitas Dataset</h3>
+            <div id="qualityReport"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANALYTICS -->
+      <section id="analytics" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ADVANCED ANALYTICS</span>
+            <h2>Analytics & Machine Learning</h2>
+            <p>Eksplorasi pola produksi melalui statistik dan algoritma K-Means.</p>
+          </div>
+          <span class="ml-status">● MODEL READY</span>
+        </div>
+
+        <div class="ml-intro panel">
+          <div>
+            <span class="eyebrow">MACHINE LEARNING ENGINE</span>
+            <h2>K-Means Clustering</h2>
+            <p>
+              Algoritma mengelompokkan provinsi berdasarkan kemiripan
+              karakteristik produksi jagung dan kedelai.
+            </p>
+          </div>
+          <div class="ml-symbol">ML</div>
+        </div>
+
+        <div class="ml-controls panel">
+          <div>
+            <label for="clusterCount">Jumlah Cluster (K)</label>
+            <select id="clusterCount" class="select-control">
+              <option value="2">2 Cluster</option>
+              <option value="3" selected>3 Cluster</option>
+              <option value="4">4 Cluster</option>
+              <option value="5">5 Cluster</option>
+            </select>
+          </div>
+          <div>
+            <label for="clusterSeed">Inisialisasi Model</label>
+            <select id="clusterSeed" class="select-control">
+              <option value="1">Metode deterministik</option>
+            </select>
+          </div>
+          <button class="btn-primary" id="runClustering">▶ Jalankan K-Means</button>
+        </div>
+
+        <div class="ml-result-grid">
+          <div class="panel ml-result-card">
+            <span>Jumlah Provinsi</span>
+            <strong id="mlProvinceCount">33</strong>
+            <small>Data numerik yang diproses</small>
+          </div>
+          <div class="panel ml-result-card">
+            <span>Jumlah Cluster</span>
+            <strong id="mlClusterCount">3</strong>
+            <small>Konfigurasi model</small>
+          </div>
+          <div class="panel ml-result-card">
+            <span>Iterasi Model</span>
+            <strong id="mlIterations">-</strong>
+            <small>Proses optimasi K-Means</small>
+          </div>
+          <div class="panel ml-result-card">
+            <span>Silhouette Score</span>
+            <strong id="silhouetteScore">-</strong>
+            <small>Evaluasi pemisahan cluster</small>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">CLUSTER VISUALIZATION</span>
+                <h3>Production Cluster Map</h3>
+                <p>Distribusi provinsi berdasarkan dua variabel produksi.</p>
+              </div>
+            </div>
+            <div class="chart-wrap medium-chart">
+              <canvas id="clusterChart"></canvas>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">MODEL INTERPRETATION</span>
+                <h3>Cluster Profile</h3>
+                <p>Ringkasan karakteristik masing-masing kelompok.</p>
+              </div>
+            </div>
+            <div id="clusterProfiles" class="cluster-profiles">
+              <p class="empty-state">Jalankan model untuk melihat hasil pengelompokan.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">CLUSTER ASSIGNMENT</span>
+              <h3>Regional Cluster Results</h3>
+              <p>Hasil pengelompokan provinsi dari model K-Means.</p>
+            </div>
+            <button class="btn-secondary small-btn" id="downloadClusters">↓ Download Hasil</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Provinsi</th>
+                  <th>Produksi Jagung</th>
+                  <th>Produksi Kedelai</th>
+                  <th>Cluster</th>
+                </tr>
+              </thead>
+              <tbody id="clusterTableBody">
+                <tr><td colspan="4" class="empty-state">Model belum dijalankan.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>Batasan model:</strong> K-Means di sini mengelompokkan perbedaan
+          produksi antarprovinsi pada tahun 2015. Model ini bukan prediksi produksi
+          masa depan. Silhouette Score merupakan evaluasi struktur cluster dan
+          bukan ukuran akurasi prediksi.
+        </div>
+      </section>
+
+      <!-- TRADE -->
+      <section id="trade" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">TRADE INTELLIGENCE</span>
+            <h2>Trade & Market Strategy</h2>
+            <p>Rancangan strategi pengadaan dan perdagangan komoditas.</p>
+          </div>
+          <span class="simulation-label">SIMULATION CONCEPT</span>
+        </div>
+
+        <div class="trade-hero panel">
+          <div>
+            <span class="eyebrow">MARKET OPPORTUNITY</span>
+            <h2>Connecting Local Supply<br>to Wider Markets.</h2>
+            <p>
+              Memanfaatkan informasi produksi daerah sebagai salah satu
+              dasar awal untuk merancang jaringan pemasok dan distribusi.
+            </p>
+          </div>
+          <div class="trade-icon">⇄</div>
+        </div>
+
+        <div class="three-grid">
+          <div class="panel info-card">
+            <div class="info-icon">⌖</div>
+            <h3>Domestic Procurement</h3>
+            <p>Identifikasi daerah potensial untuk rencana pengadaan komoditas.</p>
+          </div>
+          <div class="panel info-card">
+            <div class="info-icon">⇢</div>
+            <h3>Distribution Planning</h3>
+            <p>Perencanaan distribusi berdasarkan lokasi dan potensi produksi.</p>
+          </div>
+          <div class="panel info-card">
+            <div class="info-icon">◎</div>
+            <h3>Export Opportunity</h3>
+            <p>Pengembangan kajian peluang pasar internasional dengan data tambahan.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">PROCUREMENT SCENARIO</span>
+              <h3>Supply Region Simulation</h3>
+              <p>Simulasi sederhana untuk menentukan komoditas dan wilayah potensial.</p>
+            </div>
+          </div>
+
+          <div class="simulation-form">
+            <div>
+              <label for="tradeCommodity">Komoditas</label>
+              <select id="tradeCommodity" class="select-control">
+                <option value="jagung">Jagung</option>
+                <option value="kedelai">Kedelai</option>
+              </select>
+            </div>
+            <div>
+              <label for="tradeTop">Jumlah wilayah</label>
+              <select id="tradeTop" class="select-control">
+                <option value="3">3 Wilayah</option>
+                <option value="5" selected>5 Wilayah</option>
+                <option value="10">10 Wilayah</option>
+              </select>
+            </div>
+            <button class="btn-primary" id="runTradeSimulation">Analisis Wilayah</button>
+          </div>
+
+          <div id="tradeResult" class="trade-results">
+            <p class="empty-state">Jalankan simulasi untuk melihat wilayah dengan produksi tertinggi.</p>
+          </div>
+        </div>
+
+        <div class="notice">
+          Data produksi tidak dapat digunakan sendirian untuk memastikan surplus,
+          kesiapan ekspor, harga jual, permintaan pasar, atau volume perdagangan.
+          Analisis tersebut memerlukan data tambahan.
+        </div>
+      </section>
+
+      <!-- REPORTS -->
+      <section id="reports" class="page-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">REPORT & DOCUMENTATION</span>
+            <h2>Report Center</h2>
+            <p>Ringkasan data dan fasilitas dokumentasi analisis.</p>
+          </div>
+        </div>
+
+        <div class="report-grid">
+          <div class="panel report-card">
+            <div class="report-icon">▤</div>
+            <span class="eyebrow">RAW DATA</span>
+            <h3>Raw Dataset Report</h3>
+            <p>Unduh data produksi asli dalam format CSV.</p>
+            <button class="btn-primary full-button" id="reportRaw">Download CSV</button>
+          </div>
+          <div class="panel report-card">
+            <div class="report-icon">▧</div>
+            <span class="eyebrow">PROCESSED DATA</span>
+            <h3>Statistical Report</h3>
+            <p>Unduh data kontribusi dan peringkat produksi.</p>
+            <button class="btn-primary full-button" id="reportProcessed">Download CSV</button>
+          </div>
+          <div class="panel report-card">
+            <div class="report-icon">⌁</div>
+            <span class="eyebrow">DOCUMENTATION</span>
+            <h3>Dashboard Report</h3>
+            <p>Cetak halaman dashboard menjadi dokumen PDF.</p>
+            <button class="btn-secondary full-button" id="printReport">Print / Save PDF</button>
+          </div>
+        </div>
+
+        <div class="panel report-summary">
+          <span class="eyebrow">REPORT SUMMARY</span>
+          <h3>Key Findings</h3>
+          <ul>
+            <li>Produksi jagung nasional tahun 2015 tercatat 19.612.435 ton.</li>
+            <li>Produksi kedelai nasional tahun 2015 tercatat 963.183 ton.</li>
+            <li>Jawa Timur menempati peringkat pertama untuk kedua komoditas.</li>
+            <li>Data produksi dapat menjadi dasar awal pemetaan potensi wilayah.</li>
+            <li>Analisis ekspor-impor memerlukan data perdagangan tambahan.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="main-footer">
+        <div><strong>NUSA PANGAN INTELLIGENCE</strong> · PT Nusa Pangan Nusantara</div>
+        <span>Business Intelligence Project · Dataset 2015</span>
+      </footer>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>
